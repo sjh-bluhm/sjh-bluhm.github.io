@@ -1,0 +1,350 @@
+/* =============================================================================
+   SITE-WIDE THEME CONFIGURATION
+
+   Change these variables to customize colors and fonts across the entire site.
+   Each page can also override these in its own <style> section.
+   ============================================================================= */
+
+:root {
+  /* -------------------------------------------------------------------------
+     FONTS
+
+     To change fonts:
+     1. Pick fonts from https://fonts.google.com
+     2. Update the @import below
+     3. Change the font-family values here
+     ------------------------------------------------------------------------- */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* -------------------------------------------------------------------------
+     COLORS - GLOBAL
+
+     These are the default colors used across the site.
+     ------------------------------------------------------------------------- */
+  --color-bg: #0a0a0a;
+  --color-text: #e8e8e8;
+  --color-text-muted: #888888;
+  --color-accent: #c9a962;
+  --color-link: #c9a962;
+  --color-link-hover: #e8d4a8;
+
+  /* -------------------------------------------------------------------------
+     SPACING & LAYOUT
+     ------------------------------------------------------------------------- */
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+
+  --max-width: 1400px;
+  --border-radius: 4px;
+
+  /* -------------------------------------------------------------------------
+     GRID SETTINGS
+
+     Change these to adjust how many items appear per row
+     ------------------------------------------------------------------------- */
+  --grid-min-width: 250px;  /* Minimum width of each grid item */
+  --grid-gap: 1.5rem;       /* Space between grid items */
+}
+
+/* =============================================================================
+   GOOGLE FONTS IMPORT
+
+   Add or change fonts here. Visit https://fonts.google.com to browse fonts.
+   ============================================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* =============================================================================
+   BASE STYLES
+   ============================================================================= */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  min-height: 100vh;
+}
+
+/* =============================================================================
+   TYPOGRAPHY
+   ============================================================================= */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 0 var(--spacing-md) 0;
+}
+
+h1 {
+  font-size: 3rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 2rem;
+  color: var(--color-accent);
+}
+
+p {
+  margin: 0 0 var(--spacing-md) 0;
+}
+
+a {
+  color: var(--color-link);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--color-link-hover);
+}
+
+/* =============================================================================
+   LAYOUT
+   ============================================================================= */
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+}
+
+/* =============================================================================
+   NAVIGATION
+   ============================================================================= */
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: linear-gradient(to bottom, var(--color-bg) 0%, transparent 100%);
+}
+
+.nav-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.nav-links {
+  display: flex;
+  gap: var(--spacing-lg);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--color-accent);
+}
+
+/* =============================================================================
+   PAGE HEADER
+   ============================================================================= */
+
+.page-header {
+  padding: calc(var(--spacing-xl) * 2) 0 var(--spacing-xl) 0;
+  text-align: center;
+}
+
+.page-header h1 {
+  margin-bottom: var(--spacing-sm);
+}
+
+.page-header .subtitle {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+/* =============================================================================
+   GRID GALLERY
+
+   Used for albums, books, and other visual collections.
+   ============================================================================= */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--grid-min-width), 1fr));
+  gap: var(--grid-gap);
+  padding: var(--spacing-lg) 0;
+}
+
+.gallery-item {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: var(--border-radius);
+  background: #1a1a1a;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-item .overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: var(--spacing-md);
+  background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+
+.gallery-item .title {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.gallery-item .subtitle {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+/* =============================================================================
+   LINKS LIST
+
+   Used for the links/articles page.
+   ============================================================================= */
+
+.links-list {
+  list-style: none;
+  margin: 0;
+  padding: var(--spacing-lg) 0;
+}
+
+.link-item {
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 3px solid var(--color-accent);
+  border-radius: 0 var(--border-radius) var(--border-radius) 0;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.link-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateX(4px);
+}
+
+.link-item a {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.link-item .description {
+  margin-top: var(--spacing-sm);
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.link-item .category {
+  display: inline-block;
+  margin-top: var(--spacing-sm);
+  padding: 0.25rem 0.75rem;
+  background: rgba(201, 169, 98, 0.15);
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-radius: 2px;
+}
+
+/* =============================================================================
+   FOOTER
+   ============================================================================= */
+
+.footer {
+  padding: var(--spacing-xl) var(--spacing-lg);
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  margin-top: var(--spacing-xl);
+}
+
+/* =============================================================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================================================= */
+
+@media (max-width: 768px) {
+  :root {
+    --grid-min-width: 150px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .nav-links {
+    gap: var(--spacing-md);
+  }
+
+  .page-header {
+    padding-top: calc(var(--spacing-xl) * 1.5);
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-inner {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+}

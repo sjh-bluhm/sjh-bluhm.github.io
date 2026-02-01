@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books | My Interests</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- =========================================================================
+       PAGE-SPECIFIC CUSTOMIZATION
+
+       Uncomment and modify the variables below to customize ONLY this page.
+       These will override the global settings in style.css
+
+       Example: Books might look better with a warmer accent color
+       ========================================================================= -->
+  <style>
+    /*
+    :root {
+      --color-bg: #0a0d0f;
+      --color-accent: #8fbc8f;
+      --grid-min-width: 180px;
+    }
+    */
+
+    /* Books are typically taller than square, so we adjust the aspect ratio */
+    .gallery-item {
+      aspect-ratio: 2/3;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">My Interests</a>
+      <ul class="nav-links">
+        <li><a href="albums.html">Albums</a></li>
+        <li><a href="books.html" class="active">Books</a></li>
+        <li><a href="links.html">Links</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Page Header -->
+    <header class="page-header">
+      <h1>Books</h1>
+      <p class="subtitle">Words that shaped my thinking</p>
+    </header>
+
+    <!-- ==========================================================================
+         BOOK GALLERY
+
+         HOW TO ADD A NEW BOOK:
+         1. Upload your book cover image to the "images/books/" folder
+         2. Copy one of the gallery-item blocks below
+         3. Update the src to point to your image: images/books/your-cover.jpg
+         4. Update the title and author
+
+         TEMPLATE:
+         <div class="gallery-item">
+           <img src="images/books/your-book-cover.jpg" alt="Book Title">
+           <div class="overlay">
+             <div class="title">Book Title</div>
+             <div class="subtitle">Author Name</div>
+           </div>
+         </div>
+         ========================================================================== -->
+    <div class="gallery-grid">
+
+      <!-- Book 1 -->
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/300x450/1a1a2e/c9a962?text=Book+1" alt="Sample Book 1">
+        <div class="overlay">
+          <div class="title">Sample Book</div>
+          <div class="subtitle">Author Name</div>
+        </div>
+      </div>
+
+      <!-- Book 2 -->
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/300x450/16213e/c9a962?text=Book+2" alt="Sample Book 2">
+        <div class="overlay">
+          <div class="title">Another Book</div>
+          <div class="subtitle">Another Author</div>
+        </div>
+      </div>
+
+      <!-- Book 3 -->
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/300x450/0f3460/c9a962?text=Book+3" alt="Sample Book 3">
+        <div class="overlay">
+          <div class="title">Great Novel</div>
+          <div class="subtitle">Favorite Writer</div>
+        </div>
+      </div>
+
+      <!-- Book 4 -->
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/300x450/1a1a2e/c9a962?text=Book+4" alt="Sample Book 4">
+        <div class="overlay">
+          <div class="title">Classic Work</div>
+          <div class="subtitle">Literary Legend</div>
+        </div>
+      </div>
+
+      <!-- Book 5 -->
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/300x450/16213e/c9a962?text=Book+5" alt="Sample Book 5">
+        <div class="overlay">
+          <div class="title">Modern Read</div>
+          <div class="subtitle">Contemporary Author</div>
+        </div>
+      </div>
+
+      <!-- Add more books below by copying the template above -->
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Curated with care</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albums | My Interests</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- =========================================================================
+       PAGE-SPECIFIC CUSTOMIZATION
+
+       Uncomment and modify the variables below to customize ONLY this page.
+       These will override the global settings in style.css
+
+       Example: Give this page a different background color or accent color
+       ========================================================================= -->
+  <style>
+    /*
+    :root {
+      --color-bg: #0d0d12;
+      --color-accent: #e07b53;
+      --grid-min-width: 200px;
+    }
+    */
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">My Interests</a>
+      <ul class="nav-links">
+        <li><a href="albums.html" class="active">Albums</a></li>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="links.html">Links</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Page Header -->
+    <header class="page-header">
+      <h1>Albums</h1>
+      <p class="subtitle">Music that moves me</p>
+    </header>
+
+    <!-- ==========================================================================
+         ALBUM GALLERY
+
+         HOW TO ADD A NEW ALBUM:
+         1. Upload your album art image to the "images/albums/" folder
+         2. Copy one of the gallery-item blocks below
+         3. Update the src to point to your image: images/albums/your-image.jpg
+         4. Update the title and artist
+
+         TEMPLATE:
+         <div class="gallery-item">
+           <img src="images/albums/your-album-art.jpg" alt="Album Name">
+           <div class="overlay">
+             <div class="title">Album Name</div>
+             <div class="subtitle">Artist Name</div>
+           </div>
+         </div>
+         ========================================================================== -->
+    <div class="gallery-grid">
+
+      <!-- Album 1 -->
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x400/1a1a2e/c9a962?text=Album+1" alt="Sample Album 1">
+        <div class="overlay">
+          <div class="title">Sample Album</div>
+          <div class="subtitle">Artist Name</div>
+        </div>
+      </div>
+
+      <!-- Album 2 -->
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x400/16213e/c9a962?text=Album+2" alt="Sample Album 2">
+        <div class="overlay">
+          <div class="title">Another Album</div>
+          <div class="subtitle">Another Artist</div>
+        </div>
+      </div>
+
+      <!-- Album 3 -->
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x400/0f3460/c9a962?text=Album+3" alt="Sample Album 3">
+        <div class="overlay">
+          <div class="title">Great Record</div>
+          <div class="subtitle">Favorite Band</div>
+        </div>
+      </div>
+
+      <!-- Album 4 -->
+      <div class="gallery-item">
+        <img src="https://via.placeholder.com/400x400/1a1a2e/c9a962?text=Album+4" alt="Sample Album 4">
+        <div class="overlay">
+          <div class="title">Classic LP</div>
+          <div class="subtitle">Legendary Artist</div>
+        </div>
+      </div>
+
+      <!-- Add more albums below by copying the template above -->
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Curated with care</p>
+  </footer>
+
+</body>
+</html>

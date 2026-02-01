@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Interests</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- =========================================================================
+       PAGE-SPECIFIC CUSTOMIZATION
+
+       Uncomment and modify the variables below to customize ONLY this page.
+       These will override the global settings in style.css
+       ========================================================================= -->
+  <style>
+    /*
+    :root {
+      --color-bg: #0a0a0a;
+      --color-text: #e8e8e8;
+      --color-accent: #c9a962;
+      --font-heading: 'Playfair Display', Georgia, serif;
+      --font-body: 'Inter', sans-serif;
+    }
+    */
+
+    /* Landing page specific styles */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: var(--spacing-xl);
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      margin-bottom: var(--spacing-md);
+    }
+
+    .hero .tagline {
+      font-size: 1.25rem;
+      color: var(--color-text-muted);
+      font-style: italic;
+      margin-bottom: var(--spacing-xl);
+    }
+
+    .categories {
+      display: flex;
+      gap: var(--spacing-lg);
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .category-link {
+      padding: var(--spacing-md) var(--spacing-lg);
+      border: 1px solid var(--color-accent);
+      border-radius: var(--border-radius);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      transition: all 0.3s ease;
+    }
+
+    .category-link:hover {
+      background: var(--color-accent);
+      color: var(--color-bg);
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HERO SECTION
+
+       Customize the title and tagline below.
+       ========================================================================== -->
+  <main class="hero">
+    <h1>My Interests</h1>
+    <p class="tagline">A curated collection of things I love</p>
+
+    <!-- ==========================================================================
+         NAVIGATION LINKS
+
+         Add or remove categories as needed.
+         ========================================================================== -->
+    <nav class="categories">
+      <a href="albums.html" class="category-link">Albums</a>
+      <a href="books.html" class="category-link">Books</a>
+      <a href="links.html" class="category-link">Links</a>
+    </nav>
+  </main>
+
+</body>
+</html>
